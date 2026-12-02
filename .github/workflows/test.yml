@@ -11,9 +11,10 @@ jobs:
     permissions:
       id-token: write
       contents: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/tdr_test.yml@b469512bc31f0425270a12b87ebe68807c3a1daf # v0.0.46
+    uses: nationalarchives/tdr-github-actions/.github/workflows/tdr_test.yml@5a96b84cf82bce1371168cc31cb89f88cad86763 # v0.0.53
     with:
       repo-name: tdr-draft-metadata-validator
+      java-version: ${{vars.JAVA_RUNTIME}}
       test-command: |
         sbt "scalafmtCheckAll; test"
     secrets:
