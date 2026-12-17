@@ -23,7 +23,7 @@ object Dependencies {
 
   lazy val scalaCsv = "com.github.tototoshi" %% "scala-csv" % "2.0.0"
   lazy val scalaTest = "org.scalatest" %% "scalatest" % "3.2.20"
-  lazy val metadataValidation = "uk.gov.nationalarchives" %% "tdr-metadata-validation" % "0.0.276" exclude ("uk.gov.nationalarchives", "da-metadata-schema")
+  lazy val metadataValidation = "uk.gov.nationalarchives" %% "tdr-metadata-validation" % "0.0.277" exclude ("uk.gov.nationalarchives", "da-metadata-schema")
   lazy val metadataSchema = "uk.gov.nationalarchives" %% "da-metadata-schema" % metadataSchemaVersion
   lazy val generatedGraphql = "uk.gov.nationalarchives" %% "tdr-generated-graphql" % "0.0.501"
   lazy val graphqlClient = "uk.gov.nationalarchives" %% "tdr-graphql-client" % "0.0.309"
@@ -32,7 +32,7 @@ object Dependencies {
   lazy val awsLambda = "com.amazonaws" % "aws-lambda-java-core" % "1.4.1"
   lazy val awsLambdaJavaEvents = "com.amazonaws" % "aws-lambda-java-events" % "3.16.1"
   lazy val s3Utils = "uk.gov.nationalarchives" %% "s3-utils" % "0.1.345"
-  lazy val awsSsm = "software.amazon.awssdk" % "ssm" % "2.60.3"
+  lazy val awsSsm = "software.amazon.awssdk" % "ssm" % "2.60.4"
   lazy val log4catsSlf4j = "org.typelevel" %% "log4cats-slf4j" % log4CatsVersion
   lazy val slf4jSimple = "org.slf4j" % "slf4j-simple" % "2.0.20"
   lazy val mockitoScala = "org.mockito" %% "mockito-scala" % mockitoScalaVersion
@@ -42,5 +42,5 @@ object Dependencies {
   lazy val circeParser = "io.circe" %% "circe-parser" % circeVersion
   lazy val circeGenericExtras = "io.circe" %% "circe-generic-extras" % "0.14.4"
   lazy val utf8Validator = "uk.gov.nationalarchives" % "utf8-validator" % "1.2"
-  lazy val scalaLogging = "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  lazy val scalaLogging = "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
 }
